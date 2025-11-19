@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DailyBuddiesApi.Database/DailyBuddiesApi.Database.csproj" />
+  <Project Path="DailyBuddiesApi/DailyBuddiesApi.csproj" />
+</Solution>

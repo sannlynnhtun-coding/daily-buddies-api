@@ -1,0 +1,6 @@
+@DailyBuddiesApi_HostAddress = http://localhost:5278
+
+GET {{DailyBuddiesApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
